@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff2cf">
+  <meta name="description" content="1–4-sinf bolalari uchun qiziqarli va foydali ta'limiy o'yinlar.">
+  <title>Kichkintoy — O‘yna va o‘rgan!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-bg">
+    <header class="header">
+      <a class="logo" href="#"><span class="logo-icon">🌈</span><span>KICHKINTOY<span class="logo-dot">.</span><small>O‘YNA VA O‘RGAN!</small></span></a>
+      <div class="header-right"><div class="level-pill">⭐ <b id="totalStars">0</b> yulduz</div><button class="sound-btn" id="soundBtn" aria-label="Ovoz">🔊</button></div>
+    </header>
+
+    <main>
+      <section id="home" class="home">
+        <div class="hero">
+          <div class="hero-copy">
+            <span class="hello-pill">👋 Salom, bilimdon!</span>
+            <h1>O‘yna, o‘rgan<br>va <em>yulduz yig‘!</em></h1>
+            <p>Har kuni ozgina mashq — katta bilim sari qadam! Sarguzashtingni tanla.</p>
+            <div class="hero-buttons"><button class="main-btn" id="exploreBtn">O‘YINLARNI KO‘R <span>➜</span></button><span class="safe-note">🛡️ Bolalar uchun xavfsiz muhit</span></div>
+          </div>
+          <div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="cloud cloud-one"></div><div class="cloud cloud-two"></div><div class="rainbow">🌈</div><div class="mascot">🦊</div><div class="float-star star-a">⭐</div><div class="float-star star-b">✨</div><div class="hill hill-back"></div><div class="hill hill-front"></div></div>
+        </div>
+
+        <section class="grade-section">
+          <div class="section-heading"><div><span class="mini-label">SENING SINFING</span><h2>Sinfni tanla</h2></div><span class="heading-emoji">🎒</span></div>
+          <div class="grade-grid" id="gradeGrid">
+            <button class="grade-card selected" data-grade="1"><span>🐣</span><b>1-sinf</b><small>Boshlovchi</small></button>
+            <button class="grade-card" data-grade="2"><span>🐼</span><b>2-sinf</b><small>Izlanuvchi</small></button>
+            <button class="grade-card" data-grade="3"><span>🦁</span><b>3-sinf</b><small>Bilimdon</small></button>
+            <button class="grade-card" data-grade="4"><span>🚀</span><b>4-sinf</b><small>Chempion</small></button>
+          </div>
+        </section>
+
+        <section class="level-section">
+          <div class="section-heading"><div><span class="mini-label">BOSQICHNI TANLA</span><h2>Qaysi darajada o‘ynaysan?</h2></div><span class="heading-emoji">🎯</span></div>
+          <div class="level-grid" id="levelGrid">
+            <button class="level-card selected" data-level="easy"><span>🌱</span><b>Oson</b><small>Bilimni mustahkamla</small></button>
+            <button class="level-card" data-level="medium"><span>🚴</span><b>O‘rta</b><small>O‘zingni sinab ko‘r</small></button>
+            <button class="level-card" data-level="hard"><span>🏆</span><b>Qiyin</b><small>Chempion bo‘l!</small></button>
+          </div>
+        </section>
+
+        <section class="games-section" id="gamesSection">
+          <div class="section-heading"><div><span class="mini-label">SARGUZASHT BOSHLANDI</span><h2>Qaysi o‘yinni tanlaysan?</h2></div><span class="heading-emoji">🎮</span></div>
+          <div class="game-grid">
+            <article class="game-card race">
+              <div class="game-visual race-visual"><span class="visual-badge">🏁 POYGA</span><div class="road"></div><div class="toy-car">🚗</div><span class="visual-spark">✨</span></div>
+              <div class="game-info"><div class="game-title-row"><h3>Bilimlar poygasi</h3><span class="age">1–4</span></div><p>To‘g‘ri javob ber, mashinangni marraga yetkaz!</p><button class="play-btn" data-game="race">O‘YNASH <span>➜</span></button></div>
+            </article>
+            <article class="game-card catch">
+              <div class="game-visual catch-visual"><span class="visual-badge">🌟 ARCADE</span><div class="basket">🧺</div><div class="falling f1">🍎</div><div class="falling f2">⭐</div><div class="falling f3">🍐</div></div>
+              <div class="game-info"><div class="game-title-row"><h3>Yulduzlarni tut</h3><span class="age">1–4</span></div><p>Kerakli javobni top va foydali narsalarni yig‘!</p><button class="play-btn" data-game="catch">O‘YNASH <span>➜</span></button></div>
+            </article>
+            <article class="game-card memory">
+              <div class="game-visual memory-visual"><span class="visual-badge">🧠 XOTIRA</span><div class="memory-tiles"><i>🍓</i><i>🐸</i><i>🍓</i><i>🐸</i></div></div>
+              <div class="game-info"><div class="game-title-row"><h3>Juftini top</h3><span class="age">1–4</span></div><p>Rasmlarni eslab qol va bir xil juftliklarni top.</p><button class="play-btn" data-game="memory">O‘YNASH <span>➜</span></button></div>
+            </article>
+            <article class="game-card quiz">
+              <div class="game-visual quiz-visual"><span class="visual-badge">📚 BILIM</span><div class="big-book">📖</div><span class="q-mark">?</span><span class="pencil">✏️</span></div>
+              <div class="game-info"><div class="game-title-row"><h3>Bilimdon viktorinasi</h3><span class="age">1–4</span></div><p>Matematika, ona tili va tabiat bo‘yicha savollar.</p><button class="play-btn" data-game="quiz">O‘YNASH <span>➜</span></button></div>
+            </article>
+          </div>
+        </section>
+        <section class="progress-card"><div class="trophy">🏆</div><div><b>Harakat qilgan — yutadi!</b><p>O‘yinlarda yulduz to‘pla va o‘z natijangni yaxshila.</p></div><div class="progress-count"><strong id="homeStars">0</strong><small>YULDUZ</small></div></section>
+      </section>
+
+      <section id="game" class="game-screen hidden">
+        <div class="game-top"><button id="backBtn" class="back-btn">← Menyuga</button><div class="game-top-title" id="activeTitle">Bilimlar poygasi</div><div class="game-stars">⭐ <b id="gameStars">0</b></div></div>
+        <div class="play-area">
+          <div class="play-stats"><span id="roundLabel">1-savol / 8</span><span id="scoreLabel">Hisob: 0</span></div>
+          <div id="raceTrack" class="race-track"><div class="track-line"></div><div class="finish">🏁</div><div id="playerCar" class="player-car">🚙</div><div id="opponentCar" class="opponent-car">🚕</div></div>
+          <div id="questionBox" class="question-box"><span class="question-topic" id="topic">MATEMATIKA</span><h2 id="question">5 + 3 = ?</h2><div id="answers" class="answers"></div><p id="feedback" class="feedback" aria-live="polite">To‘g‘ri javobni tanla!</p></div>
+          <div id="memoryBoard" class="memory-board hidden"></div>
+          <div id="catchBoard" class="catch-board hidden"></div>
+          <div class="game-actions"><button id="nextBtn" class="main-btn hidden">KEYINGI SAVOL ➜</button><button id="restartBtn" class="soft-btn">↻ Qayta boshlash</button></div>
+        </div>
+      </section>
+    </main>
+    <footer><span>🌈 KICHKINTOY — BILIM OLISH QIZIQ!</span><span>CREATOR: ZENVIX STUDIO</span></footer>
+  </div>
+  <div id="celebrate" class="celebrate hidden">🎉 Barakalla! ⭐</div>
+  <script src="app.js"></script>
+</body>
+</html>
